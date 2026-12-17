@@ -2,7 +2,6 @@
 SELECT * FROM Production.Product
 SELECT * FROM Production.ProductSubcategory
 SELECT * FROM Production.ProductCategory
-
 SELECT * FROM Sales.SalesOrderDetail
 
 SELECT
