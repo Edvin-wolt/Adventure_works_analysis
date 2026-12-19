@@ -1,0 +1,1 @@
+SELECT SUM(LineTotal) AS TotalSales FROM Sales.SalesOrderDetail
